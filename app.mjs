@@ -40,7 +40,7 @@ document.addEventListener('DOMContentLoaded', async () => {
             // Securely map the exact 'song_id' property from your dataset
             const hydratedEvents = [];
             for (const ev of rawEvents) {
-                const songMeta = await getSong(ev.song_id); 
+                const songMeta = await getSong(ev.song_id);
 
                 if (songMeta) {
                     hydratedEvents.push({

@@ -94,7 +94,8 @@ select:focus {
     border-left: 4px solid var(--color-primary);
     border-radius: 0 4px 4px 0;
 }
-div{
+
+div {
     background-color: white;
     box-shadow: 0 4px 6px rgba(0, 0, 0, 0.5);
     padding: 10%;
