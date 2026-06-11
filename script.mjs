@@ -5,7 +5,8 @@
 // You can't open the index.html file using a file:// URL.
 
 import { countUsers } from "./common.mjs";
+import { getUserIDs, getSong, getListenEvents } from"./data.mjs";
 
-window.onload = function () {
-  document.querySelector("body").innerText = `There are ${countUsers()} users`;
-};
+// window.onload = function () {
+//   document.querySelector("body").innerText = `There are ${countUsers()} users`;
+// };

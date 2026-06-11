@@ -1,8 +1,32 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
   <head>
     <script type="module" src="script.mjs"></script>
+    <script type="module" src="analytics.mjs"></script>
+    <script type="module" src="app.mjs"></script>
+    <title>Music Data</title>
+    <link rel="stylesheet" href="style.css">
   </head>
   <body>
+    <div class="dshboard-container">
+    <header>
+     <h1>Music Listening Analytics</h1>
+    </header>
+    <main>
+    <section aria-labelledby="user-selection-heading">
+      <h2 id="user-selection-heading" style="display:none;">User Selection</h2>
+      <label for="user-selector">Select a user profile to analyze:</label>
+      <select id="user-selector">
+        <option value="">-- Choose a user --</option>
+      </select>
+    </section>
+
+    <hr>
+
+    <section id="results-container" aria-live="polite">
+      <p>Please choose a user from the dropdown menu above to view their analytics.</p>
+    </section>
+  </main>
+  </div>
   </body>
 </html>
